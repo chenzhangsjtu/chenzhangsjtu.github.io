@@ -73,7 +73,7 @@ author_profile: true
 
 ### C38. Accelerating MoE with Dynamic In-Switch Computing on Multi-GPUs
 * Qijun Zhang, **Chen Zhang\***, Zhuoshan Zhou, Haibo Wang, Zhe Zhou, Zhipeng Tu, Guangyu Sun, Zhiyao Xie, Yijia Diao, Zhigang Ji, Jingwen Leng, Guanghui He, Minyi Guo
-* Proceedings of the 53th Annual International Symposium on Computer Architecture (ISCA 2026)【[PDF](https://arxiv.org/abs/2605.05607)】
+* Proceedings of the 53th Annual International Symposium on Computer Architecture (ISCA 2026)【[PDF](https://chenzhangsjtu.github.io//files/2026-ISCA-dysharp.pdf)】
 
 ### C37. Optimizing 3D Gaussian Splatting with Axis-Shared Rasterization and Order-independent Transmittance
 * Zhican Wang, Guanghui He*, Lingjun Gao, Dantong Liu, Shell Xu Hu, Chen Zhang, Zhuoran Song, Nicholas Lane, Hongxiang Fan
